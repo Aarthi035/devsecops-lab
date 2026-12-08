@@ -1,0 +1,9 @@
+[submodule "Experiment_01_Git"]
+	path = Experiment_01_Git
+	url = https://github.com/Aarthi035/devops-git-essentials.git
+[submodule "Experiment_03_GitHub_Actions"]
+	path = Experiment_03_GitHub_Actions
+	url = https://github.com/Aarthi035/github-actions-docker-ci.git
+[submodule "Experiment_04_Jenkins_Docker"]
+	path = Experiment_04_Jenkins_Docker
+	url = https://github.com/Aarthi035/jenkins-docker-deployment.git
